@@ -1,0 +1,33 @@
+version: "3.8"
+
+services:
+  __APP_ID__:
+    image: neosmemo/memos:26.11.3
+    container_name: __APP_ID__
+    restart: unless-stopped
+    volumes:
+      # Memos' data directory (upstream's documented volume): the
+      # SQLite database, uploaded files and settings all live here.
+      # The image declares this path as a volume and uses it as its
+      # working directory; mounting the TOS data folder keeps notes
+      # across restarts and upgrades.
+      - /Volume1/DockerAppData/__APP_ID__/data:/var/opt/memos
+    ports:
+      - "18092:5230"
+    environment:
+      - TZ=${TZ:-Asia/Shanghai}
+    healthcheck:
+      # Upstream's own readiness endpoint (server/server.go): GET
+      # /healthz pings the database and answers 200 "Service ready."
+      # while it answers, 503 otherwise. wget ships in the Alpine
+      # image, so no extra tooling is needed for the probe.
+      test: ["CMD", "wget", "-q", "-O", "/dev/null", "http://localhost:5230/healthz"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 60s
+
+x-app-meta:
+  web:
+    port: 18092
+    protocol: http

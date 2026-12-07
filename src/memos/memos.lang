@@ -1,0 +1,137 @@
+# ============================================================
+# Multilingual file for the Memos TOS 7 Docker application.
+# File name MUST be: memos.lang
+# 26 languages per guide 8.5.1. Sections not translated are filled
+# with the English text (allowed by guide 9.2 / 8.5.3).
+# __PUBLISHER__ is replaced by tos_pipeline.py at build time.
+# ============================================================
+
+[zh-cn]
+name = "Memos"
+auth = "__PUBLISHER__"
+descript = "Memos 是轻量开源的自托管笔记应用，把日常想法汇成个人时间线。用 Markdown 和 #标签 快速记录笔记、链接和代码片段，所有数据都保存在 NAS 上的应用数据目录中。基于 Memos 官方 Docker 镜像（MIT 许可证）打包。首次使用时还没有账号：请打开网页界面注册，第一个账号即成为管理员（host）。默认不设登录；创建账号前请将应用置于可信网络中使用。"
+
+[zh-hk]
+name = "Memos"
+auth = "__PUBLISHER__"
+descript = "Memos 是輕量開源的自架筆記應用，把日常想法匯成個人時間線。用 Markdown 和 #標籤 快速記錄筆記、連結和程式碼片段，所有資料都儲存在 NAS 上的應用資料目錄中。基於 Memos 官方 Docker 映像（MIT 授權）打包。首次使用時還沒有帳號：請打開網頁介面註冊，第一個帳號即成為管理員（host）。預設不設登入；建立帳號前請將應用置於可信網路中使用。"
+
+[en-us]
+name = "Memos"
+auth = "__PUBLISHER__"
+descript = "Memos is a lightweight, open-source, self-hosted note-taking app that brings your everyday thoughts together in a personal timeline. Capture quick notes, links and code snippets with Markdown and #tags — everything stays in the app's data folder on your NAS. Packaged from the official Memos Docker image (MIT license). On first use there is no account yet: open the web UI and sign up — the first account becomes the host (admin). No login is set up by default; keep the app on a trusted network until you create your account."
+
+[ko-kr]
+name = "Memos"
+auth = "__PUBLISHER__"
+descript = "Memos는 일상의 생각을 개인 타임라인으로 모아주는 가볍고 오픈소스인 셀프 호스팅 메모 앱입니다. Markdown과 #태그로 빠른 메모, 링크, 코드 조각을 기록하세요. 모든 데이터는 NAS의 앱 데이터 폴더에 저장됩니다. 공식 Memos Docker 이미지(MIT 라이선스)를 기반으로 패키징되었습니다. 처음 사용할 때는 계정이 없습니다. 웹 UI를 열고 가입하세요. 첫 번째 계정이 호스트(관리자)가 됩니다. 기본적으로 로그인은 설정되어 있지 않으므로 계정을 만들 때까지 신뢰할 수 있는 네트워크에서 사용하세요."
+
+[ja-jp]
+name = "Memos"
+auth = "__PUBLISHER__"
+descript = "Memos は軽量なオープンソースのセルフホスト型メモアプリで、日々の思いつきを個人のタイムラインにまとめます。Markdown と #タグでメモ・リンク・コード断片を素早く記録でき、すべてのデータは NAS 上のアプリのデータフォルダに保存されます。公式 Memos Docker イメージ（MIT ライセンス）を基にパッケージ化しました。初回はアカウントがまだありません。Web UI を開いてサインアップしてください。最初のアカウントがホスト（管理者）になります。既定ではログインは設定されていないため、アカウントを作成するまでは信頼できるネットワークでご利用ください。"
+
+[de-de]
+name = "Memos"
+auth = "__PUBLISHER__"
+descript = "Memos ist eine leichtgewichtige Open-Source-Notiz-App mit eigenem Hosting, die Ihre alltäglichen Gedanken in einer persönlichen Zeitleiste sammelt. Erfassen Sie schnelle Notizen, Links und Code-Schnipsel mit Markdown und #Tags — alles bleibt im Datenordner der App auf Ihrem NAS. Paketiert aus dem offiziellen Memos-Docker-Image (MIT-Lizenz). Bei der ersten Verwendung gibt es noch kein Konto: Öffnen Sie die Weboberfläche und registrieren Sie sich — das erste Konto wird zum Host (Admin). Standardmäßig ist keine Anmeldung eingerichtet; nutzen Sie die App in einem vertrauenswürdigen Netzwerk, bis Sie Ihr Konto erstellt haben."
+
+[fr-fr]
+name = "Memos"
+auth = "__PUBLISHER__"
+descript = "Memos est une application de prise de notes légère, open source et auto-hébergée qui rassemble vos pensées quotidiennes dans une chronologie personnelle. Capturez rapidement notes, liens et extraits de code avec Markdown et des #tags — tout reste dans le dossier de données de l'application sur votre NAS. Package créé à partir de l'image Docker officielle Memos (licence MIT). Lors de la première utilisation, aucun compte n'existe encore : ouvrez l'interface Web et inscrivez-vous — le premier compte devient l'hôte (administrateur). Aucune connexion n'est configurée par défaut ; utilisez l'application sur un réseau de confiance jusqu'à la création de votre compte."
+
+[it-it]
+name = "Memos"
+auth = "__PUBLISHER__"
+descript = "Memos è un'app per appunti leggera, open source e auto-ospitata che raccoglie i tuoi pensieri quotidiani in una timeline personale. Cattura rapidamente note, collegamenti e frammenti di codice con Markdown e #tag — tutto resta nella cartella dati dell'app sul tuo NAS. Pacchetto basato sull'immagine Docker ufficiale di Memos (licenza MIT). Al primo utilizzo non esiste ancora alcun account: apri l'interfaccia Web e registrati — il primo account diventa l'host (amministratore). Per impostazione predefinita non è configurato alcun accesso; usa l'app su una rete fidata finché non crei il tuo account."
+
+[es-es]
+name = "Memos"
+auth = "__PUBLISHER__"
+descript = "Memos es una aplicación ligera, de código abierto y autoalojada para tomar notas que reúne tus pensamientos cotidianos en una línea de tiempo personal. Captura notas rápidas, enlaces y fragmentos de código con Markdown y #etiquetas — todo permanece en la carpeta de datos de la aplicación en tu NAS. Empaquetado desde la imagen Docker oficial de Memos (licencia MIT). La primera vez aún no hay ninguna cuenta: abre la interfaz web y regístrate — la primera cuenta se convierte en el anfitrión (administrador). No hay ningún inicio de sesión configurado por defecto; usa la aplicación en una red de confianza hasta que crees tu cuenta."
+
+[hu-hu]
+name = "Memos"
+auth = "__PUBLISHER__"
+descript = "A Memos egy könnyű, nyílt forráskódú, saját üzemeltetésű jegyzetalkalmazás, amely mindennapi gondolatait személyes idővonalba rendezi. Rögzítsen gyorsan jegyzeteket, hivatkozásokat és kódrészleteket Markdownnal és #címkékkel — minden az alkalmazás adatmappájában marad a NAS-on. A hivatalos Memos Docker-kép (MIT licenc) alapján csomagolva. Első használatkor még nincs fiók: nyissa meg a webes felületet és regisztráljon — az első fiók lesz a házigazda (adminisztrátor). Alapértelmezés szerint nincs bejelentkezés beállítva; a fiók létrehozásáig megbízható hálózaton használja az alkalmazást."
+
+[pl-pl]
+name = "Memos"
+auth = "__PUBLISHER__"
+descript = "Memos to lekka, otwartoźródłowa, samodzielnie hostowana aplikacja do notatek, która gromadzi codzienne myśli w osobistej osi czasu. Zapisuj szybkie notatki, linki i fragmenty kodu przy użyciu Markdown i #tagów — wszystko pozostaje w folderze danych aplikacji na Twoim NAS. Spakowano na podstawie oficjalnego obrazu Docker Memos (licencja MIT). Przy pierwszym użyciu nie ma jeszcze konta: otwórz interfejs internetowy i zarejestruj się — pierwsze konto zostaje hostem (administratorem). Domyślnie nie skonfigurowano logowania; korzystaj z aplikacji w zaufanej sieci, dopóki nie utworzysz konta."
+
+[tr-tr]
+name = "Memos"
+auth = "__PUBLISHER__"
+descript = "Memos, günlük düşüncelerinizi kişisel bir zaman çizelgesinde toplayan hafif, açık kaynaklı, kendi kendine barındırılan bir not uygulamasıdır. Markdown ve #etiketlerle hızlı notlar, bağlantılar ve kod parçacıkları yakalayın — her şey NAS'ınızdaki uygulamanın veri klasöründe kalır. Resmi Memos Docker görüntüsünden (MIT lisansı) paketlenmiştir. İlk kullanımda henüz hesap yoktur: web arayüzünü açın ve kaydolun — ilk hesap sunucu (yönetici) olur. Varsayılan olarak oturum açma ayarlı değildir; hesabınızı oluşturana kadar uygulamayı güvenilir bir ağda kullanın."
+
+[ru-ru]
+name = "Memos"
+auth = "__PUBLISHER__"
+descript = "Memos — лёгкое приложение для заметок с открытым исходным кодом и собственным хостингом, которое собирает повседневные мысли в личную ленту. Быстро записывайте заметки, ссылки и фрагменты кода с помощью Markdown и #тегов — всё остаётся в папке данных приложения на вашем NAS. Пакет собран из официального Docker-образа Memos (лицензия MIT). При первом использовании учётной записи ещё нет: откройте веб-интерфейс и зарегистрируйтесь — первая учётная запись станет хостом (администратором). По умолчанию вход не настроен; используйте приложение в доверенной сети, пока не создадите свою учётную запись."
+
+[pt-pt]
+name = "Memos"
+auth = "__PUBLISHER__"
+descript = "O Memos é uma aplicação de notas leve, de código aberto e autoalojada que reúne os seus pensamentos do dia a dia numa linha temporal pessoal. Capture notas rápidas, ligações e excertos de código com Markdown e #etiquetas — tudo fica na pasta de dados da aplicação no seu NAS. Empacotado a partir da imagem Docker oficial do Memos (licença MIT). Na primeira utilização ainda não existe nenhuma conta: abra a interface Web e registe-se — a primeira conta torna-se o anfitrião (administrador). Não existe nenhuma sessão iniciada por predefinição; use a aplicação numa rede de confiança até criar a sua conta."
+
+[cs-cz]
+name = "Memos"
+auth = "__PUBLISHER__"
+descript = "Memos is a lightweight, open-source, self-hosted note-taking app that brings your everyday thoughts together in a personal timeline. Capture quick notes, links and code snippets with Markdown and #tags — everything stays in the app's data folder on your NAS. Packaged from the official Memos Docker image (MIT license). On first use there is no account yet: open the web UI and sign up — the first account becomes the host (admin). No login is set up by default; keep the app on a trusted network until you create your account."
+
+[da-dk]
+name = "Memos"
+auth = "__PUBLISHER__"
+descript = "Memos is a lightweight, open-source, self-hosted note-taking app that brings your everyday thoughts together in a personal timeline. Capture quick notes, links and code snippets with Markdown and #tags — everything stays in the app's data folder on your NAS. Packaged from the official Memos Docker image (MIT license). On first use there is no account yet: open the web UI and sign up — the first account becomes the host (admin). No login is set up by default; keep the app on a trusted network until you create your account."
+
+[nl-nl]
+name = "Memos"
+auth = "__PUBLISHER__"
+descript = "Memos is a lightweight, open-source, self-hosted note-taking app that brings your everyday thoughts together in a personal timeline. Capture quick notes, links and code snippets with Markdown and #tags — everything stays in the app's data folder on your NAS. Packaged from the official Memos Docker image (MIT license). On first use there is no account yet: open the web UI and sign up — the first account becomes the host (admin). No login is set up by default; keep the app on a trusted network until you create your account."
+
+[nb-no]
+name = "Memos"
+auth = "__PUBLISHER__"
+descript = "Memos is a lightweight, open-source, self-hosted note-taking app that brings your everyday thoughts together in a personal timeline. Capture quick notes, links and code snippets with Markdown and #tags — everything stays in the app's data folder on your NAS. Packaged from the official Memos Docker image (MIT license). On first use there is no account yet: open the web UI and sign up — the first account becomes the host (admin). No login is set up by default; keep the app on a trusted network until you create your account."
+
+[sv-se]
+name = "Memos"
+auth = "__PUBLISHER__"
+descript = "Memos is a lightweight, open-source, self-hosted note-taking app that brings your everyday thoughts together in a personal timeline. Capture quick notes, links and code snippets with Markdown and #tags — everything stays in the app's data folder on your NAS. Packaged from the official Memos Docker image (MIT license). On first use there is no account yet: open the web UI and sign up — the first account becomes the host (admin). No login is set up by default; keep the app on a trusted network until you create your account."
+
+[el-gr]
+name = "Memos"
+auth = "__PUBLISHER__"
+descript = "Memos is a lightweight, open-source, self-hosted note-taking app that brings your everyday thoughts together in a personal timeline. Capture quick notes, links and code snippets with Markdown and #tags — everything stays in the app's data folder on your NAS. Packaged from the official Memos Docker image (MIT license). On first use there is no account yet: open the web UI and sign up — the first account becomes the host (admin). No login is set up by default; keep the app on a trusted network until you create your account."
+
+[ro-ro]
+name = "Memos"
+auth = "__PUBLISHER__"
+descript = "Memos is a lightweight, open-source, self-hosted note-taking app that brings your everyday thoughts together in a personal timeline. Capture quick notes, links and code snippets with Markdown and #tags — everything stays in the app's data folder on your NAS. Packaged from the official Memos Docker image (MIT license). On first use there is no account yet: open the web UI and sign up — the first account becomes the host (admin). No login is set up by default; keep the app on a trusted network until you create your account."
+
+[th-th]
+name = "Memos"
+auth = "__PUBLISHER__"
+descript = "Memos is a lightweight, open-source, self-hosted note-taking app that brings your everyday thoughts together in a personal timeline. Capture quick notes, links and code snippets with Markdown and #tags — everything stays in the app's data folder on your NAS. Packaged from the official Memos Docker image (MIT license). On first use there is no account yet: open the web UI and sign up — the first account becomes the host (admin). No login is set up by default; keep the app on a trusted network until you create your account."
+
+[vi-vn]
+name = "Memos"
+auth = "__PUBLISHER__"
+descript = "Memos is a lightweight, open-source, self-hosted note-taking app that brings your everyday thoughts together in a personal timeline. Capture quick notes, links and code snippets with Markdown and #tags — everything stays in the app's data folder on your NAS. Packaged from the official Memos Docker image (MIT license). On first use there is no account yet: open the web UI and sign up — the first account becomes the host (admin). No login is set up by default; keep the app on a trusted network until you create your account."
+
+[id-id]
+name = "Memos"
+auth = "__PUBLISHER__"
+descript = "Memos is a lightweight, open-source, self-hosted note-taking app that brings your everyday thoughts together in a personal timeline. Capture quick notes, links and code snippets with Markdown and #tags — everything stays in the app's data folder on your NAS. Packaged from the official Memos Docker image (MIT license). On first use there is no account yet: open the web UI and sign up — the first account becomes the host (admin). No login is set up by default; keep the app on a trusted network until you create your account."
+
+[ar-sa]
+name = "Memos"
+auth = "__PUBLISHER__"
+descript = "Memos is a lightweight, open-source, self-hosted note-taking app that brings your everyday thoughts together in a personal timeline. Capture quick notes, links and code snippets with Markdown and #tags — everything stays in the app's data folder on your NAS. Packaged from the official Memos Docker image (MIT license). On first use there is no account yet: open the web UI and sign up — the first account becomes the host (admin). No login is set up by default; keep the app on a trusted network until you create your account."
+
+[he-il]
+name = "Memos"
+auth = "__PUBLISHER__"
+descript = "Memos is a lightweight, open-source, self-hosted note-taking app that brings your everyday thoughts together in a personal timeline. Capture quick notes, links and code snippets with Markdown and #tags — everything stays in the app's data folder on your NAS. Packaged from the official Memos Docker image (MIT license). On first use there is no account yet: open the web UI and sign up — the first account becomes the host (admin). No login is set up by default; keep the app on a trusted network until you create your account."
