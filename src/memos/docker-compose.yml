@@ -4,13 +4,14 @@ services:
   __APP_ID__:
     image: neosmemo/memos:26.11.3
     container_name: __APP_ID__
+    user: "0:0"
     restart: unless-stopped
-    volumes:
       # Memos' data directory (upstream's documented volume): the
       # SQLite database, uploaded files and settings all live here.
       # The image declares this path as a volume and uses it as its
       # working directory; mounting the TOS data folder keeps notes
       # across restarts and upgrades.
+    volumes:
       - /Volume1/DockerAppData/__APP_ID__/data:/var/opt/memos
     ports:
       - "18092:5230"
