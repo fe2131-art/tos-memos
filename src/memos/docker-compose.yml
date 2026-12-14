@@ -4,7 +4,7 @@ services:
   __APP_ID__:
     image: neosmemo/memos:26.11.3
     container_name: __APP_ID__
-    user: "0:0"
+    user: "1000:1000"
     restart: unless-stopped
       # Memos' data directory (upstream's documented volume): the
       # SQLite database, uploaded files and settings all live here.
